@@ -70,6 +70,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [AI Tools For Me](https://aitoolsforme.com/) - Growing AI Directory Tools.
 - [AI Tool List](https://www.aitoollist.org) - An awesome directory of AI tools
 - [AI Journey] (https://aijourney.so) - offers expert reviews and insights on AI tools to help individuals and businesses succeed by leveraging the best AI technology.
+- [aijet.cc](https://aijet.cc) - Free AI Dictionary Tools DR47
 - [AiToolz](https://aitoolz.net)Find useful AI tools.
 - [AI Toolz Dir](https://www.aitoolzdir.com) - Submit your AI Tool to aitoolzdir and get a DR 27 Backlink for free
 - [AI Parabellum](https://aiparabellum.com) - Find Tomorrow's AI Tools Today
